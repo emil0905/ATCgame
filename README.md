@@ -13,7 +13,7 @@ Du bist **Hamburg Ground (121.805)** und bringst die Flugzeuge sicher vom Stand 
 - **Automatische Updates:** Neue Versionen lädt das Spiel selbst
 
 ### Installieren
-1. Unten bei **Assets** die Datei `ATC-Ground-Setup.exe` herunterladen und starten
+1. [ATC-Ground-Setup.exe herunterladen](https://github.com/emil0905/ATCgame/releases/latest/download/ATC-Ground-Setup.exe) und starten
 2. Falls Windows warnt: „Weitere Informationen“ → „Trotzdem ausführen“. Der Installer ist noch nicht signiert.
 3. Beim ersten Start wird einmalig die Spracherkennung geladen (ca. 100–200 MB). Danach läuft sie direkt auf deinem PC.
 
